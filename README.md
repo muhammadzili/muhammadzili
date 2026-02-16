@@ -23,7 +23,7 @@
  👋 Hi, I'm <b>Muhammad Zili</b> — a passionate <b>Fullstack Developer</b> from Indonesia.<br>
  I focus on building seamless Front-End & Back-End systems that connect users with technology.<br><br>
  💼 Currently, I'm the <b>CEO at Tinkrow Foundation</b> — a technology company empowering digital innovation.<br>
- 🌐 Visit my portfolio at <a href="https://mzili.my.id">mzili.my.id</a><br><br>
+ 🌐 Visit my portfolio at <a href="https://mhmdszuli.fun">mhmdszuli.fun</a><br><br>
  ☕ I love coding, coffee, and creating something new from zero.
 </samp>
 </div>
