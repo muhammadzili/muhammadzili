@@ -1,16 +1,4 @@
 <div align="center">
-    <pre>
-    __  ________   ______    ____
-   /  |/  /__  /  /  _/ /   /  _/
-  / /|_/ /  / /   / // /    / /  
- / /  / /  / /___/ // /____/ /   
-/_/  /_/  /____/___/_____/___/   
- </pre>
-</div>
-
-<br>
-
-<div align="center">
  <img src="https://img.shields.io/badge/-Fullstack%20Developer-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white">
  <img src="https://img.shields.io/badge/-Front--End%20Engineer-61DAFB?style=for-the-badge&logo=react&logoColor=black">
  <img src="https://img.shields.io/badge/-Back--End%20Engineer-43853D?style=for-the-badge&logo=node.js&logoColor=white">
@@ -20,10 +8,10 @@
 
 <div align="center">
 <samp>
- 👋 Hi, I'm <b>Muhammad Zili</b> — a passionate <b>Fullstack Developer</b> from Indonesia.<br>
- I focus on building seamless Front-End & Back-End systems that connect users with technology.<br><br>
- 💼 Currently, I'm the <b>CEO at Tinkrow Foundation</b> — a technology company empowering digital innovation.<br>
- 🌐 Visit my portfolio at <a href="https://mhmdszuli.fun">mhmdszuli.fun</a><br><br>
+ // Hi, I'm <b>Muhammad Zili</b> — a passionate <b>Fullstack Developer</b> from Indonesia.<br>
+ // I focus on building seamless Front-End & Back-End systems that connect users with technology.<br><br>
+ // Currently, I'm the <b>CEO at Tinkrow Foundation</b> — a technology company empowering digital innovation.<br>
+ // Visit my portfolio at <a href="https://mhmdszuli.fun">mhmdszuli.fun</a><br><br>
  ☕ I love coding, coffee, and creating something new from zero.
 </samp>
 </div>
@@ -31,7 +19,7 @@
 <br>
 
 <div align="center">
- <samp><h1>🧠 My Tech Stack</h1></samp>
+ <samp><h1>// Tech Stack</h1></samp>
 </div>
 
 <div align="center">
@@ -56,7 +44,7 @@
 <br>
 
 <div align="center">
- <samp><h1>📊 GitHub Stats</h1></samp>
+ <samp><h1>// GitHub Stats</h1></samp>
 </div>
 
 <div align="center">
@@ -68,7 +56,7 @@
 <br>
 
 <div align="center">
- <samp><h1>📬 Contact Me</h1></samp>
+ <samp><h1>// Contact</h1></samp>
 </div>
 
 <div align="center">
