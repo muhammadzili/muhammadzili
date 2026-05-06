@@ -1,7 +1,5 @@
 <div align="center">
- <img src="https://img.shields.io/badge/-Fullstack%20Developer-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white">
- <img src="https://img.shields.io/badge/-Front--End%20Engineer-61DAFB?style=for-the-badge&logo=react&logoColor=black">
- <img src="https://img.shields.io/badge/-Back--End%20Engineer-43853D?style=for-the-badge&logo=node.js&logoColor=white">
+ <samp><h1>// Muhammad Zili</h1></samp>
 </div>
 
 <br>
@@ -14,6 +12,14 @@
  // Visit my portfolio at <a href="https://mhmdszuli.fun">mhmdszuli.fun</a><br><br>
  ☕ I love coding, coffee, and creating something new from zero.
 </samp>
+</div>
+
+<br>
+
+<div align="center">
+ <img src="https://img.shields.io/badge/-Fullstack%20Developer-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white">
+ <img src="https://img.shields.io/badge/-Front--End%20Engineer-61DAFB?style=for-the-badge&logo=react&logoColor=black">
+ <img src="https://img.shields.io/badge/-Back--End%20Engineer-43853D?style=for-the-badge&logo=node.js&logoColor=white">
 </div>
 
 <br>
