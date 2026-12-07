@@ -106,60 +106,6 @@ I'm a **Fullstack Developer** and **System / Infrastructure Engineer** based in 
 
 <br/>
 
-<!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
-
-## <samp>// Featured Projects</samp>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚀 <a href="https://github.com/muhammadzili/lxd-zzz-manager">lxd-zzz-manager</a></h3>
-      <p>Bash CLI to manage <b>LXD containers as lightweight VPS</b> — resource limits, SSH access, and automatic port forwarding.</p>
-      <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
-      <img src="https://img.shields.io/badge/LXD-333333?style=flat-square&logo=linuxcontainers&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🖥️ <a href="https://github.com/muhammadzili/serzil">serzil</a></h3>
-      <p><b>VPS control panel</b> for provisioning and managing containers, built on Node.js and LXC.</p>
-      <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" />
-      <img src="https://img.shields.io/badge/LXC-333333?style=flat-square&logo=linuxcontainers&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎵 <a href="https://github.com/muhammadzili/sonabits-music-player">sonabits-music-player</a></h3>
-      <p>Lightweight Android <b>music streaming player</b> — synced lyrics, offline download, in-app updates. Flutter app + Rust (axum) API + PostgreSQL.</p>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>☁️ <a href="https://github.com/muhammadzili/cloudvault">cloudvault</a></h3>
-      <p><b>Self-hosted file management</b> with secure public sharing, dynamic branding, and granular API access. Built for speed and privacy.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⛓️ <a href="https://github.com/muhammadzili/ArthaChain">ArthaChain</a></h3>
-      <p>A <b>proof-of-work crypto network</b> implemented from scratch in Python — blocks, mining, and peer-to-peer consensus.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔐 <a href="https://github.com/muhammadzili/PearPeak">PearPeak</a></h3>
-      <p><b>End-to-end encrypted P2P chat</b> with both CLI and PyQt6 GUI interfaces, backed by Supabase.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <i>More work — <a href="https://github.com/muhammadzili?tab=repositories">browse all repositories →</a></i>
-</p>
-
-<br/>
-
 <!-- ═══════════════════════════ STATS ═══════════════════════════ -->
 
 ## <samp>// By the Numbers</samp>
@@ -194,9 +140,6 @@ I'm a **Fullstack Developer** and **System / Infrastructure Engineer** based in 
 
   <a href="mailto:zilizero0@gmail.com">
     <img src="https://img.shields.io/badge/Email-zilizero0@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://t.me/mhmdszuli">
-    <img src="https://img.shields.io/badge/Telegram-@mhmdszuli-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
   <a href="https://github.com/muhammadzili">
     <img src="https://img.shields.io/badge/GitHub-muhammadzili-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
