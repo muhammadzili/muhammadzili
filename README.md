@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9B5DE5,100:00BBF9&height=220&section=header&text=Muhammad%20Zili&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Fullstack%20Developer%20%E2%80%A2%20System%20%26%20Infrastructure%20Engineer&descAlignY=57&descSize=18&animation=fadeIn" alt="Muhammad Zili" />
+  <img width="100%" src="assets/banner.svg" alt="Muhammad Zili — Fullstack Developer, System & Infrastructure Engineer" />
 
   <a href="https://github.com/muhammadzili">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=9B5DE5&center=true&vCenter=true&width=620&lines=Fullstack+Developer+from+Indonesia;System+%2F+Infra+%2F+Distributed+Systems;Low-level+%2B+high-level%2C+end+to+end;Building+from+zero%2C+shipping+to+production" alt="Typing SVG" />
@@ -214,6 +214,6 @@ I'm a **Fullstack Developer** and **System / Infrastructure Engineer** based in 
 
   <br/><br/>
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00BBF9,100:9B5DE5&height=120&section=footer" alt="footer" />
+  <img width="100%" src="assets/footer.svg" alt="Muhammad Zili — Indonesia" />
 
 </div>
